@@ -1,0 +1,50 @@
+.heading-1{
+    color: aqua;
+    background-color: yellowgreen;
+    text-align: center;
+}.images-1{
+    height: 450px;
+    width: 450px;
+    border: dotted darkblue
+}.paragraph-1{
+    height: 100px;
+    width: 100px;
+    border: dotted red;
+}.heading-2{
+    height: 300px;
+    width: 300px;
+    border: dotted red;
+}.images-2{
+    height: 350px;
+    width: 350px;
+    border: dotted teal;
+}.paragraph-2{
+    height: 260px;
+    width: 260px;
+    border: dotted olive;
+}
+.heading-3{
+    height: 300px;
+    width:  300px;
+    border: dotted palevioletred;
+}.images-3{
+    height: 120px;
+    width: 120px;
+    border: dotted seagreen;
+}.paragraph-3{
+    height: 210px;
+    width: 210px;
+    border: dotted lawngreen;
+}.heading-4{
+    height: 250px;
+    width: 250px;
+    border: dotted darkgreen;
+}.images-4{
+    height: 120px;
+    width: 120px;
+    border: aqua;
+}.paragraph-4{
+    height: 120px;
+    width: 120px;
+    border: dotted slateblue;
+}

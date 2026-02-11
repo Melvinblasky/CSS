@@ -1,0 +1,15 @@
+div h1{
+    color: blue;
+    background-color: aqua;
+    font-size: 50px;
+}
+div img{
+    color: yellowgreen;
+    background-color: blueviolet;
+    font-size: 30px;
+}
+div p{
+    color: indianred;
+    background-color: firebrick;
+    font-size: 50px;
+}

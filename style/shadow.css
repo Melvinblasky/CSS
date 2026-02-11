@@ -1,0 +1,31 @@
+img{
+    width: 300px;
+    height: 300px;
+}
+.head-1{
+    text-shadow: 2px 2px red;
+}
+.head-2{
+    text-shadow: 2px 4px yellow;
+}
+.head-3{
+    text-shadow: 4px 2px 6px blue;
+}
+.img-1{
+    box-shadow: 2px 2px red;
+}
+.img-2{
+    box-shadow: 2px 4px blue;
+}
+.img-3{
+    box-shadow: 4px 2px 6px green;
+}
+.parag-1{
+    text-shadow: -2px -2px red;
+}
+.parag-2{
+    text-shadow: -2px -4px yellow;
+}
+.parag-3{
+    text-shadow: -4px -6px green;
+}

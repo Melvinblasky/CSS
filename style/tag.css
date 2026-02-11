@@ -1,0 +1,26 @@
+body{
+    background-color: aqua;
+}
+img{
+    height: 300px;
+    width: 300px;
+    border: 2px dotted red;
+}
+h1{
+    background-color: blue;
+}
+h2{
+    background-color: blueviolet;
+}
+h3{
+    background-color: green;
+}
+p{
+    background-color: aquamarine;
+}
+ul{
+    border: 2px dotted gold;
+}
+li{
+    background-color: yellow;
+}

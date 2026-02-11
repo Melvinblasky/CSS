@@ -1,0 +1,55 @@
+img{
+    height: 300px;
+    width: 300px;
+}
+.heading-1{
+    border-width: 2px;
+    border-style: solid;
+    border-color: red;
+    padding: 50px;  
+}
+.heading-2{
+    border: 20px dotted green;
+}
+.heading-3{
+    border: 20px dashed blue;
+}
+.heading-4{
+    border: 2px double hotpink;
+}
+.heading-5{
+    border: 2px groove darkblue;
+}
+.paragraph-1{
+    border-top: 2px solid red;
+}
+.paragraph-2{
+    border-top: 2px dotted yellow;
+}
+.paragraph-3{
+    border-left: 2px double gold;
+}
+.paragraph-4{
+    border-right: 2px dotted teal;
+}
+.paragraph-5{
+    border-bottom: 20px black;
+}
+.img-1{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 2px dashed #fa2c;
+}
+.img-2{
+    border-radius: 0 50%;
+}
+.img-3{
+    border-radius: 0 50% 0 50%;
+}
+.img-4{
+    border-radius: 0 0 0  50%;
+}
+.img-5{
+    border-radius:0 0 50%;
+}

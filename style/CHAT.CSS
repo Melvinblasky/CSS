@@ -1,0 +1,44 @@
+.container{
+    height: 1350px;
+    width: 90%;
+    background-color: dodgerblue;
+    margin: 0 auto;
+}
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+header{
+    height: 300px;
+    width: 100%;
+    background-color: yellow;
+}
+nav{
+    height: 50px;
+    width: 100%;
+    background-color: forestgreen;
+}
+.content-1{
+    height: 800px;
+    width: 33.3%;
+    background-color: crimson;
+    float: left;
+}
+.content-2{
+    height: 800px;
+    width: 33.3%;
+    background-color: chartreuse;
+    float: left;
+}
+.content-3{
+    height: 800px;
+    width: 33.3%;
+    background-color: darkmagenta;
+    float: left;
+}
+footer{
+    height: 200px;
+    width: 100%;
+    background-color: darkorange;
+}

@@ -1,0 +1,134 @@
+.container{
+    height: 1600px;
+    width: 90%;
+    background-color: #88ff00;
+    margin: 0 auto;
+}
+header{
+    height: 250px;
+    width: 100%;
+    background-color: yellow;
+    background-image:url(../IMAGES/img1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+nav{
+    height: 100px;
+    width: 100%;
+    background-color: #50228b;
+}
+.content{
+    height: 1000px;
+    width: 100%;
+    background-color: khaki;
+}
+footer{
+    height: 250px;
+    width: 100%;
+    background-color: darkorange;
+}
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+.content-1{
+    height: 1000px;
+    width: 25%;
+    background-color: yellow;
+    float: left;
+}
+.content-2{
+    height: 1000px;
+    width: 25%;
+    background-color: #88ff00;
+    float: left;
+}
+.content-3{
+    height: 1000px;
+    width: 25%;
+    background-color: darkblue;
+    float: left;
+}
+.content-4{
+    height: 1000px;
+    width: 25%;
+    background-color: hsl(120, 70%, 47%);
+    float: left;
+}
+.content-1up{
+    height: 335px;
+    width: 100%;
+    background-color: cornflowerblue;
+}
+.content-1mid{
+    height: 335px;
+    width: 100%;
+    background-color: crimson;
+}
+.content-1down{
+    height: 335px;
+    width: 100%;
+    background-color: darkorange;
+}
+.content-4up{
+    height: 335px;
+    width: 100%;
+    background-color: fuchsia;
+}
+.content-4mid{
+    height: 335px;
+    width: 100%;
+    background-color: lightseagreen;
+}
+.content-4down{
+    height: 335px;
+    width: 100%;
+    background-color: mediumaquamarine;
+}
+.contentr1{
+    height: 334px;
+    width: 50%;
+    background-color: chartreuse;
+    float: left;
+}
+.contentl1{
+    height: 334px;
+    width: 50%;
+    background-color: darkgoldenrod;
+    float: left;
+}
+.content4lr{
+    height: 334px;
+    width: 50%;
+    background-color: deepskyblue;
+    float: left;
+}
+.content4ll{
+    height: 334px;
+    width: 50%;
+    background-color: indianred;
+    float: left;
+}
+.img1{
+    height: 335px;
+    width: 100%;
+}
+.img3{
+    height: 335px;
+    width: 100%;
+}
+.img4{
+    height: 334px;
+    width: 100%;
+}
+.img5{
+    height: 334px;
+    width: 100%;
+}
+.img6{
+    height: 334px;
+    width: 100%;
+}

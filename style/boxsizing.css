@@ -1,0 +1,14 @@
+.box-1{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    padding: 200px;
+    float: left;
+}
+.box-2{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    padding: 200px;
+    float: right;
+}

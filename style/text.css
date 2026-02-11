@@ -1,0 +1,32 @@
+body{
+    background-color: #ff9076;
+}
+.heading-1{
+    color: blue;
+    background-color: #453;
+    border: 2px dotted #fafa20;
+    font-size: 40px;
+    text-decoration: dashed;
+}
+.heading-2{
+    background-color: yellow;
+    color: #1A73E8;
+    font-size: 50px;
+    text-decoration:line-through;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    line-height: 20px;
+}
+.heading-3{
+    color: #fa4bc0;
+    background-color: #012f; 
+}
+.paragraph-1{
+    line-height: 40px;
+}
+.paragraph-2{
+    line-height: 50px;
+}
+.paragraph-3{
+    line-height: 60px;
+}

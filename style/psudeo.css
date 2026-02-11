@@ -1,0 +1,39 @@
+body{
+    background-color: aquamarine;
+}
+.header-1{
+    color: darkcyan;
+    background-color: blueviolet;
+}
+.header-1:hover{
+    color: blueviolet;
+    background-color: darkcyan;
+}
+.header-2{
+    color: saddlebrown;
+    background-color: chartreuse;
+}
+.header-2:hover{
+    text-align: center;
+}
+.img-1:hover{
+    border-radius:50%;
+}
+.img-2{
+    height: 300px;
+    width: 300px;
+}
+.img-3{
+    height: 300px;
+    width: 300px;
+}
+p::first-letter{
+    color: #fafa20;
+    font-size: 28px;
+    font-family: 'Courier New', Courier, monospace;
+}
+p::first-line{
+    color: #fafa20;
+    font-size: 28px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}

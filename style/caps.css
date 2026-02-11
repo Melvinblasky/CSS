@@ -1,0 +1,58 @@
+body{
+    background-color: aqua;
+}
+.container{
+    height: 1850px;
+    width: 100%;
+    background-color: #88ff00;
+    margin: 0 auto;
+}
+header{
+    height: 300px;
+    width: 100%;
+    background-color: yellow;
+}
+nav{
+    height: 300px;
+    width: 100%;
+    background-color: #50228b;
+}
+.content{
+    height: 1000px;
+    width: 100%;
+    background-color: khaki;
+}
+footer{
+    height: 250px;
+    width: 100%;
+    background-color: darkorange;
+}
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+.content-1{
+    height: 1000px;
+    width: 25%;
+    /* background-color: navajowhite; */
+    float: left;
+}
+.content-2{
+    height: 1000px;
+    width: 25%;
+    /* background-color: green; */
+    float: left;
+}
+.content-3{
+    height: 1000px;
+    width: 25%;
+    /* background-color: darkmagenta; */
+    float: left;
+}
+.content-4{
+    height: 1000px;
+    width: 25%;
+    /* background-color: #ff5050; */
+    float: left;
+}

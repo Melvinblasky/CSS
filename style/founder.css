@@ -1,0 +1,93 @@
+.container{
+    height: 300px;
+    background-image: url();
+    background-size: cover;
+}
+.team1{
+    height: 300px;
+    width: 20%;
+    margin: 2%;
+    border-radius: 15%;
+    background-image: url(../IMAGES/img19.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    float: left;
+}
+.team2{
+    height: 300px;
+    width: 20%;
+    margin: 2%;
+    border-radius: 15%;
+    background-image: url(../IMAGES/img20.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    float: left;
+}
+.team3{
+    height: 300px;
+    width: 20%;
+    margin: 2%;
+    border-radius: 15%;
+    background-image: url(../IMAGES/img21.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    float: left;
+}
+.team4{
+    height: 300px;
+    width: 20%;
+    margin: 2%;
+    border-radius: 15%;
+    background-image: url(../IMAGES/img15.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    float: left;
+}
+.team5{
+    height: 300px;
+    width: 20%;
+    margin: 2%;
+    border-radius: 15%;
+    background-image: url(../IMAGES/img19.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    float: left;
+}
+.team6{
+    height: 300px;
+    width: 20%;
+    margin: 2%;
+    border-radius: 15%;
+    background-image: url(../IMAGES/img15.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    float: left;
+}
+.team7{
+    height: 300px;
+    width: 20%;
+    margin: 2%;
+    border-radius: 15%;
+    background-image: url(../IMAGES/img20.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    float: left;
+}
+.team8{
+    height: 300px;
+    width: 20%;
+    margin: 2%;
+    border-radius: 15%;
+    background-image: url(../IMAGES/img22.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    float: left;
+}
+div{
+    background-color: whitesmoke;
+    text-align: center;
+    width: 95%;
+    margin-left: 3%;
+    border-radius: 10px 10px 10px 10px;
+    margin-top: 80%;
+}

@@ -1,0 +1,21 @@
+ul{
+    width: 100%;
+    height: 100px;
+    background-color: blue;
+    text-align: center
+}
+ul li{
+    display: inline-block;
+    padding-top: 40px;
+}
+ul li a{
+    color: greenyellow;
+    background-color: hsl(135, 61%, 33%);
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+ul li a:hover{
+    color: hotpink;
+    background-color: khaki;
+}

@@ -1,0 +1,14 @@
+body{
+    background-color: blueviolet;
+}
+h1{
+    background-color: aqua;
+}
+img{
+    height: 300px;
+    width: 300px;
+    border: 2px dotted red;
+}
+p{
+    background-color: rgb(208, 255, 0);
+}

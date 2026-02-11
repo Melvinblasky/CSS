@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0a0a0a;
+}
+/* gradient border container */
+.container{
+    padding: 3px;
+    border-radius: 20px;
+    background: linear-gradient(180deg,#00ffa6,#00d9ff);
+}
+/* glass card */
+.card{
+    width: 300px;
+    height: 500px;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: white;
+}
+/* profile */
+.profile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+.profile img{
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+}
+/* text */
+.card h2{
+    font-size: 20px;
+    font-weight: 500;
+}
+.card h1{
+    font-size: 32px;
+    font-weight: bold;
+    background: linear-gradient(90deg,#ffd86b,#ff8c00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 30px;
+}
+/* laptop box */
+.laptop{
+    width: 180px;
+    height: 120px;
+    margin: 0 auto 40px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.laptop img{
+    width: 60px;
+}
+/* button */
+button{
+   padding:12px 28px;
+}

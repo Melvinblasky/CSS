@@ -1,0 +1,26 @@
+body{
+    background-color: aquamarine;
+}
+img{
+    height: 300px;
+    width: 300px;
+    border: dashed indigo;
+}
+h1{
+    background-color: royalblue;
+}
+p{
+    background-color: aqua;
+}
+h2{
+    background-color: seagreen;
+}
+h3{
+    background-color: chocolate;
+}
+h4{
+    background-color: navy;
+}
+ul{
+    background-color: whitesmoke;
+}

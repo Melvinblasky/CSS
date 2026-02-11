@@ -1,0 +1,78 @@
+:root{
+    --text-color:red;
+    --ebuka: chartreuse;
+    --sarah:lawngreen;
+    --mattew: aqua;
+    --size :300px;
+    --chill:darkblue;
+    --back:cornflowerblue;
+    --kin:violet;
+    --me:darkmagenta;
+    --pin:chocolate;
+    --dell:forestgreen;
+}
+.head-1{
+    color: var(--pin);
+    background-color: var(--mattew);
+}
+.parag-1{
+    background-color: var(--back);
+    color:var(--kin);
+}
+.head-2{
+    color: var(--mattew);
+    background-color: var(--ebuka);
+}
+.parag-2{
+    background-color: var(--kin);
+    color: var(--pin);
+}
+.head-3{
+    color: var(--ebuka);
+    background-color: var(--back);
+}
+.parag-3{
+    background-color: var(--me);
+    color: var(--me);
+}
+.head-4{
+    color: var(--back);
+    background-color: var(--dell);
+}
+.parag-4{
+    background-color: var(--sarah);
+    color:var(--pin);
+}
+.head-5{
+    color: var(--pin);
+    background-color: var(--dell);
+}
+.parag-5{
+    background-color: var(--kin);
+    color: var(--dell);
+}
+.img-1{
+    width: var(--size);
+    height: var(--size);
+    border: 10px solid var(--text-color);
+}
+.img-2{
+    width: var(--size);
+    height: var(--size);
+    border: 10px dotted var(--chill);
+}
+.img-3{
+    width: var(--size);
+    height: var(--size);
+    border: 10px double var(--text-color);
+}
+.img-4{
+    width: var(--size);
+    height: var(--size);
+    border: 10px groove var(--sarah);
+}
+.img-5{
+    width: var(--size);
+    height: var(--size);
+    border: 10px dashed var(--chill);
+}

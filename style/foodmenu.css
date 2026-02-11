@@ -1,0 +1,33 @@
+img{
+    height: 300px;
+    width: 100%;
+    border-radius: 50%;
+}
+.row{
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+.card{
+    display: inline-block;
+    width: 20%;
+    margin: 2%;
+    border-radius: 45% 45% 5% 5%;
+    background-color: chartreuse;
+}
+.content button{
+    padding: 5px 12px;
+    border: none;
+    cursor: pointer;
+    background-color: aqua;
+    margin-top: 4%;
+    border-radius: 20px;
+}
+.content{
+    padding: 10px;
+}
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
